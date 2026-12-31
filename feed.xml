@@ -17,7 +17,7 @@
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
     <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里跟生意、跟普通人钱包有关的事。不念原稿，只说人话。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 10:30:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:05:00 +0800</lastBuildDate>
 
     <item>
       <title>第 1 期 · AI 圈抢老师，新闻联播讲了两件和装修生意有关的事</title>
@@ -32,7 +32,7 @@
 <li>一句话快讯：甲骨文拟向博通借款买 OpenAI 定制芯片；OpenAI 传 2027 上半年上市；韩国 35 亿美元投前沿 AI 公司；小米发布机器人模型 Xiaomi-Robotics-2。</li>
 </ul>
 <p>主播：小六（男声）、小航（女声）</p>]]></description>
-      <enclosure url="https://github.com/Bin9506/ai-night-flight/releases/download/ep001-2026-12-31/ai-night-flight-ep001-2026-12-31.mp3" length="7145132" type="audio/mpeg" />
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/episodes/ep001-2026-12-31.mp3" length="7145132" type="audio/mpeg" />
       <guid isPermaLink="false">ai-night-flight-ep001-2026-12-31</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:title>第 1 期 · AI 圈抢老师，新闻联播讲了两件和装修生意有关的事</itunes:title>
