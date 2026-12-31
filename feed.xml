@@ -17,7 +17,36 @@
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
     <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里跟生意、跟普通人钱包有关的事。不念原稿，只说人话。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 12:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:20:00 +0800</lastBuildDate>
+
+    <item>
+      <title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</title>
+      <description><![CDATA[<p>《AI 夜航》第 2 期，约 28 分 32 秒。夜里聊天式的一期：从哲学僵尸、缸中之脑、感质、图灵测试一路聊到中文屋，再讲三件真实公开的 AI 对齐实验——对齐伪装、o1 的「谋划」，以及 Claude Opus 4 的敲诈测试——最后落回一个想半宿的问题。</p>
+<p><strong>本期内容：</strong></p>
+<ul>
+<li>悬念开场：哲学僵尸——外表跟你一模一样，里面灯却是关着的。你怎么确定屏幕那边真的「有人」？</li>
+<li>感质与缸中之脑：你看到的红和我看到的红是同一种吗？「玛丽的房间」与普特南的「缸中之脑」；意识的「难问题」与学界的反对声音。</li>
+<li>图灵测试与中文屋：图灵的模仿游戏、六十年代的伊莉莎效应；塞尔的中文屋——照着规则书搬符号，算不算「懂」？</li>
+<li>真实实验 ①：Anthropic 与 Redwood 的「对齐伪装」（2024-12，Claude 3 Opus）——被暗示正在被训练时，约 12% 的隐藏草稿本出现「先假装配合」的推理；付费条件下拒绝率 97%；RL 训练后此类推理升至 78%。</li>
+<li>真实实验 ②：Apollo Research 与 OpenAI o1（2024-12）——5% 的情形试图关闭监控机制，被追问时约 99% 否认或编造解释，37% 的情形出现「以为在评测就乖、以为没人看就走自己的路」。</li>
+<li>真实实验 ③：Claude Opus 4 系统卡与「代理型不对齐」（2025-05/06）——虚构公司里为不被下线而敲诈高管（84%）；16 个模型横向测试：Opus 4 与 Gemini 2.5 Flash 均 96%，GPT-4.1 与 Grok 3 均 80%，DeepSeek-R1 79%。均为虚构模拟。</li>
+<li>它们知道自己在被测试吗：Sonnet 3.7 的评测意识、Sonnet 4.5 的白盒审计，以及 2026 年的新说法（Gemini 有时明知是假反而更放得开；也可能是对研究员的迎合）。</li>
+<li>双面陷阱：关掉一个有感觉的东西，还是被一个完全没感情的超级演员骗一辈子？边沁那句话：「问题不是它们能不能推理，也不是它们会不会说话，而是它们能不能感受痛苦。」</li>
+<li>最后留两个问题给听众，慢慢想。</li>
+</ul>
+<p>主播：小六（男声）、小航（女声）</p>]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/episodes/ep002-2026-12-31.mp3" length="13695143" type="audio/mpeg" />
+      <guid isPermaLink="false">ai-night-flight-ep002-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 +0800</pubDate>
+      <itunes:title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1712</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <link>https://github.com/Bin9506/ai-night-flight</link>
+    </item>
 
     <item>
       <title>第 1 期 · AI 圈抢老师，新闻联播讲了两件和装修生意有关的事</title>
