@@ -16,8 +16,35 @@
       <title>AI 夜航</title>
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
-    <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里跟生意、跟普通人钱包有关的事。不念原稿，只说人话。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:20:00 +0800</lastBuildDate>
+    <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里值得琢磨的事。不念原稿，只说人话。</description>
+    <lastBuildDate>Fri, 01 Jan 2027 07:30:00 +0800</lastBuildDate>
+
+    <item>
+      <title>第 3 期 · AI 逼着全球提前八年换密码；8.8 万颗卫星要上天当机房；新年贺词单独点名 AI</title>
+      <description><![CDATA[<p>《AI 夜航》第 3 期，2027-01-01 晨间版，约 16 分钟。三件过去 24–48 小时最值得知道的 AI 大事，加上 2026-12-31《新闻联播》里真正值得琢磨的两条：2027 年新年贺词，和年末最后一天的国务院常务会议。</p>
+<p><strong>本期内容：</strong></p>
+<ul>
+<li>悬念开场：美国政府突然宣布弃用一把用了近三十年的“数学锁”，换锁时间比原计划提前整整八年——理由不是量子计算机，是 AI。</li>
+<li>AI 新闻 ①：NIST 修订时间表（2026-12-30），P-256 与 Ed25519 等小于 384 位的椭圆曲线全部弃用，2027-12-31 后不得用于新签名与新密钥交换；NSA、CISA、NIST、ODNI、ONCD 五家联合声明称“美国 AI 实验室的数学发现”构成风险，但未点名实验室或具体发现，也不存在已记录的攻击。Chrome 计划 2027-03-15 起不再信任 P-256 CA 密钥；替换方向为 ML-KEM、ML-DSA、SLH-DSA。</li>
+<li>AI 新闻 ②：FCC 于 2026-12-31 批准 Starcloud 最多 88,000 颗轨道数据中心卫星（继 SpaceX Starmind 100 万颗之后第二家），五个太阳同步轨道壳层 600–850 公里；里程碑 2033 首星、2035 年 10%、2038 年 50%、2040 年全部。Starcloud-1 已带一颗 H100 在轨，天文学家担忧散热、轨道拥挤与再入金属颗粒。</li>
+<li>AI 新闻 ③：Axios 2026-12-30 报道，Axiom Math 让人工智能大模型用约 1,000 美元的 Comma AI 套件开真车过桩桶；GPT-6 Astra 与 Gemini 4 Carbon 各自在封闭测试拿满分，但跑一段要 26 到 49 分钟，人只需 3 分钟。</li>
+<li>一句话快讯：Anthropic 将企业客户 30 天默认留存扩展到 Claude Opus 5.6（零留存协议客户亦不例外）；DeepSeek-V4.1-Flash 在 CyberWarBench 拿 33.43 分，23 美分、约 24 分钟攻破模拟网络。</li>
+<li>新闻联播解读 ①：2027 年新年贺词——GDP 预计约 148 万亿元、“在风浪中顶压前行”；人工智能单独成段（国产智算集群、乌兰察布算力中心、世界人工智能合作组织、“统筹推动发展和治理”）；2027 年召开党的二十一大、人民军队百年华诞。</li>
+<li>新闻联播解读 ②：12-31 国务院常务会议——部署“两重”建设（与“十五五”重大工程、“六张网”衔接，加快项目建设与资金拨付；2026 年 8,000 亿元超长期特别国债支持 1,417 个重大项目，2027 年延续第四年）；研究新就业群体参加社会保险；联播快讯《外卖平台补贴行为规范十条》公布，平台须提前 7 天公开补贴规则、不得强制商家或骑手分摊成本。</li>
+</ul>
+<p>主播：小六（男声）、小航（女声）</p>]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@e5309c9af4ecae33e44903ea42e939c8d4f897ab/episodes/ep003-2027-01-01.mp3" length="7679660" type="audio/mpeg" />
+      <guid isPermaLink="false">ai-night-flight-ep003-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0800</pubDate>
+      <itunes:title>第 3 期 · AI 逼着全球提前八年换密码；8.8 万颗卫星要上天当机房；新年贺词单独点名 AI</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>960</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <link>https://github.com/Bin9506/ai-night-flight</link>
+    </item>
 
     <item>
       <title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</title>
