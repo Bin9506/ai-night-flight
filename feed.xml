@@ -21,7 +21,7 @@
 
     <item>
       <title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</title>
-      <description><![CDATA[<p>《AI 夜航》第 2 期，约 28 分 32 秒。夜里聊天式的一期：从哲学僵尸、缸中之脑、感质、图灵测试一路聊到中文屋，再讲三件真实公开的 AI 对齐实验——对齐伪装、o1 的「谋划」，以及 Claude Opus 4 的敲诈测试——最后落回一个想半宿的问题。</p>
+      <description><![CDATA[<p>《AI 夜航》第 2 期，约 28 分 21 秒。夜里聊天式的一期：从哲学僵尸、缸中之脑、感质、图灵测试一路聊到中文屋，再讲三件真实公开的 AI 对齐实验——对齐伪装、o1 的「谋划」，以及 Claude Opus 4 的敲诈测试——最后落回一个想半宿的问题。</p>
 <p><strong>本期内容：</strong></p>
 <ul>
 <li>悬念开场：哲学僵尸——外表跟你一模一样，里面灯却是关着的。你怎么确定屏幕那边真的「有人」？</li>
@@ -35,14 +35,14 @@
 <li>最后留两个问题给听众，慢慢想。</li>
 </ul>
 <p>主播：小六（男声）、小航（女声）</p>]]></description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/episodes/ep002-2026-12-31.mp3" length="13695143" type="audio/mpeg" />
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/episodes/ep002-2026-12-31.mp3" length="13609127" type="audio/mpeg" />
       <guid isPermaLink="false">ai-night-flight-ep002-2026-12-31</guid>
       <pubDate>Thu, 31 Dec 2026 15:20:00 +0800</pubDate>
       <itunes:title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</itunes:title>
       <itunes:episode>2</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>1712</itunes:duration>
+      <itunes:duration>1701</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
