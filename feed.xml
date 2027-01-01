@@ -21,7 +21,7 @@
 
     <item>
       <title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</title>
-      <description><![CDATA[<p>《AI 夜航》第 4 期，2027-01-01 深度版，28 分 58 秒。你眼睛里真正高清的地方只有指甲盖那么大——宇宙也许一样。翻完模拟假说、普朗克像素、延迟选择量子擦除和曼德拉效应，最后发现最抠门的渲染器长在你自己脑子里。</p>
+      <description><![CDATA[<p>《AI 夜航》第 4 期，2027-01-01 深度版，29 分 11 秒。你眼睛里真正高清的地方只有指甲盖那么大——宇宙也许一样。翻完模拟假说、普朗克像素、延迟选择量子擦除和曼德拉效应，最后发现最抠门的渲染器长在你自己脑子里。</p>
 <p><strong>本期看点：</strong></p>
 <ul>
 <li>指甲盖大的高清区：中央凹只有约 2 度视角、占视网膜面积不到 1%，大脑却分了一半视觉皮层给它；盲点、眼球乱跳，全靠脑补。</li>
@@ -33,14 +33,14 @@
 <li>视觉曼德拉效应（Prasad &amp; Bainbridge 2022）：40 个图标里 7 个错得整齐；舆观 2022 年调查；DRM 虚假记忆 55%；洛夫特斯“商场走丢”25%；“撞”与“碰”只差一个词。</li>
 </ul>
 <p>主播：小六（男声）、小航（女声）。出处：Bostrom 2003/2009、Kipping 2020、CODATA 2022、Wheeler 1989、Lloyd 2002、Holometer 2015/2017、Fermi-LAT Nature 2009、Beane et al. 2014、Vazza 2025、Popular Mechanics 2026-10-20、Kim et al. 2000、Kastner 2019、Simons &amp; Chabris 1999、Drew et al. 2013、Prasad &amp; Bainbridge 2022、YouGov 2022、Roediger &amp; McDermott 1995、Loftus &amp; Pickrell 1995、Loftus &amp; Palmer 1974、Simons &amp; Levin 1998。</p>]]></description>
-      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@981fb179a1955a17a36d59816f016781008a0857/episodes/ep004-2027-01-01.mp3" length="13907756" type="audio/mpeg" />
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@a45985404d1577b9b9bed77ff71273fc32de28dd/episodes/ep004-2027-01-01.mp3" length="14006444" type="audio/mpeg" />
       <guid isPermaLink="false">ai-night-flight-ep004-2027-01-01</guid>
       <pubDate>Fri, 01 Jan 2027 19:00:00 +0800</pubDate>
       <itunes:title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</itunes:title>
       <itunes:episode>4</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>1738</itunes:duration>
+      <itunes:duration>1751</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
