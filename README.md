@@ -33,7 +33,7 @@
 
 ## 封面
 
-- 现行封面：`artwork/cover-buzhi.jpg`（1400×1400，RGB，暗炭底纯棱镜无字版）。RSS 的 `itunes:image` 与 `image/url` 都指向它。
+- 现行封面：`artwork/cover-buzhi-3000.jpg`（3000×3000，RGB，暗炭底纯棱镜无字版，满足 Apple Podcasts 3000×3000 封面要求）。RSS 的 `itunes:image` 与 `image/url` 都指向它。
 - 旧版封面 `artwork/cover.jpg`、`artwork/cover.png`（3000×3000，带《AI 夜航》字样）仅作历史存档，RSS 已不再引用。
 
 ## 订阅源与分发路线
@@ -45,7 +45,7 @@
 - **RSS 备用（GitHub raw，国内访问可能不稳）**  
   `https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`
 - **封面直链**  
-  `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg`
+  `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi-3000.jpg`
 
 在任何播客 App 里“通过 URL 添加节目 / 添加播客”，粘贴上面的 RSS 地址即可订阅。
 
@@ -54,7 +54,7 @@
 ```
 feed.xml                        播客 RSS（新增一期就是改它）
 episodes/                       每期 MP3，文件名 epNNN-YYYY-MM-DD.mp3，按不可变 commit SHA 直链引用
-artwork/cover-buzhi.jpg         现行封面（1400×1400，纯棱镜无字版）
+artwork/cover-buzhi-3000.jpg        现行封面（3000×3000，纯棱镜无字版）
 artwork/cover.jpg / cover.png   旧版带字封面，仅存档
 ```
 
@@ -87,7 +87,7 @@ artwork/cover.jpg / cover.png   旧版带字封面，仅存档
      <itunes:episodeType>full</itunes:episodeType>
      <itunes:duration>900</itunes:duration>
      <itunes:explicit>false</itunes:explicit>
-     <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
+     <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi-3000.jpg" />
      <link>https://github.com/Bin9506/ai-night-flight</link>
    </item>
    ```
@@ -114,7 +114,7 @@ artwork/cover.jpg / cover.png   旧版带字封面，仅存档
 ## 元信息约定（改 `feed.xml` 前先看）
 
 - `<atom:link rel="self">` **必须等于主订阅源**，也就是 `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/feed.xml`；不要写回 `raw.githubusercontent.com`，否则从 jsDelivr 订阅会被客户端改指向 raw 而卡住或没反应。
-- 频道级 `<itunes:image>`、`<image><url>` 与每条 `<item>` 的 `<itunes:image>` 统一指向 `artwork/cover-buzhi.jpg` 的 jsDelivr 地址。
+- 频道级 `<itunes:image>`、`<image><url>` 与每条 `<item>` 的 `<itunes:image>` 统一指向 `artwork/cover-buzhi-3000.jpg` 的 jsDelivr 地址。
 - 节目名统一为《不止于 AI》；`<copyright>` 为 `© 2027 不止于 AI`。
 - 这个仓库是公开的：`feed.xml` 与 `README.md` 都**不写**任何个人邮箱、手机号、账号、密钥或凭据。
 - 现有 4 期的 `guid`、`pubDate`、`enclosure`（其中第 2–4 期为 commit SHA 不可变直链）已冻结，不随元信息调整而改动。
@@ -125,7 +125,7 @@ artwork/cover.jpg / cover.png   旧版带字封面，仅存档
 - `<channel>`：`title` / `description` / `language=zh-cn` / `copyright` / `itunes:author` / `itunes:type=episodic` / `itunes:category text="News"` / `itunes:explicit=false` / `itunes:image` / `image` / `link` / `atom:link rel="self"` / `lastBuildDate`。
 - `<item>`：`title` / `description`（CDATA）/ `enclosure`（url + length + type="audio/mpeg"）/ `guid isPermaLink="false"` / `pubDate`（RFC 2822，+0800）/ `itunes:title` / `itunes:episode` / `itunes:season` / `itunes:episodeType` / `itunes:duration` / `itunes:explicit` / `itunes:image` / `link`。
 - 文本编码 UTF-8，正文用中文引号，`&` 一律转义为 `&amp;`，不使用 HTML 命名实体。
-- 封面为 1400×1400 正方形 JPG、RGB、无透明通道，符合 Apple 1400–3000 px 方形要求。
+- 封面为 3000×3000 正方形 JPG、RGB、无透明通道，满足 Apple Podcasts 3000×3000 封面校验要求。
 - 音频为 MP3，`length` 与实际文件字节数一致；jsDelivr 直链支持 HEAD 与 Range（`206 partial content`，`accept-ranges: bytes`）。
 
 ## 版权与声明
