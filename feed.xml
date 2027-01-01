@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI 夜航</title>
+    <title>不止于 AI</title>
     <link>https://github.com/Bin9506/ai-night-flight</link>
     <atom:link href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
@@ -10,13 +10,13 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
-    <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+    <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
     <image>
-      <url>https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg</url>
-      <title>AI 夜航</title>
+      <url>https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg</url>
+      <title>不止于 AI</title>
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
-    <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里值得琢磨的事。不念原稿，只说人话。</description>
+    <description>每天两期，不念原稿，只聊有画面、有反转、资料经得起查的故事。早上 07:00 连载《AI 从无到有》，傍晚 18:00 完全盲盒深度脑洞。本节目由 AI 辅助创作与语音合成，小六 &amp; 小航主讲。</description>
     <lastBuildDate>Fri, 01 Jan 2027 19:00:00 +0800</lastBuildDate>
 
     <item>
@@ -40,7 +40,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>1751</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
@@ -67,7 +67,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>960</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
@@ -96,7 +96,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>1701</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
@@ -122,7 +122,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>893</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
   </channel>
