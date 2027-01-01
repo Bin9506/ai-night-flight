@@ -3,25 +3,25 @@
   <channel>
     <title>不止于 AI</title>
     <link>https://github.com/Bin9506/ai-night-flight</link>
-    <atom:link href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
-    <copyright>© 2026 AI 夜航</copyright>
+    <copyright>© 2027 不止于 AI</copyright>
     <itunes:author>小六 &amp; 小航</itunes:author>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News" />
-    <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
+    <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
     <image>
-      <url>https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg</url>
       <title>不止于 AI</title>
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
-    <description>每天两期，不念原稿，只聊有画面、有反转、资料经得起查的故事。早上 07:00 连载《AI 从无到有》，傍晚 18:00 完全盲盒深度脑洞。本节目由 AI 辅助创作与语音合成，小六 &amp; 小航主讲。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 19:00:00 +0800</lastBuildDate>
+    <description>每天两期，不念原稿，只聊有画面、有反转、资料经得起查的故事。早上 07:00 连载《AI 从无到有》30 讲，从 1950 年图灵一路讲到 2027 年 AI 手机；傍晚 18:00 是一期完全盲盒的深度脑洞。本节目由 AI 辅助创作与语音合成，小六 &amp; 小航主讲。</description>
+    <lastBuildDate>Sat, 02 Jan 2027 02:40:00 +0800</lastBuildDate>
 
     <item>
       <title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</title>
-      <description><![CDATA[<p>《AI 夜航》第 4 期，2027-01-01 深度版，29 分 11 秒。把手机举到眼前，你真正看得清的地方只有指甲盖那么大——宇宙说不定也一样。这一期从模拟假说一路翻到曼德拉效应，翻到最后发现：最抠门的渲染器，长在你自己脑子里。</p>
+      <description><![CDATA[<p>《不止于 AI》第 4 期，2027-01-01 深度版，29 分 11 秒。把手机举到眼前，你真正看得清的地方只有指甲盖那么大——宇宙说不定也一样。这一期从模拟假说一路翻到曼德拉效应，翻到最后发现：最抠门的渲染器，长在你自己脑子里。</p>
 <ul>
 <li>开场：指甲盖大的高清区、盲点，和大脑替你 P 的图</li>
 <li>博斯特罗姆的三选一，和他自己的那句"我们大概不在模拟里"</li>
@@ -40,13 +40,13 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>1751</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
+      <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
     <item>
       <title>第 3 期 · AI 逼着全球提前八年换密码；8.8 万颗卫星要上天当机房；新年贺词单独点名 AI</title>
-      <description><![CDATA[<p>《AI 夜航》第 3 期，2027-01-01 晨间版，约 16 分钟。三件过去 24–48 小时最值得知道的 AI 大事，加上 2026-12-31《新闻联播》里真正值得琢磨的两条：2027 年新年贺词，和年末最后一天的国务院常务会议。</p>
+      <description><![CDATA[<p>《不止于 AI》第 3 期，2027-01-01 晨间版，约 16 分钟。三件过去 24–48 小时最值得知道的 AI 大事，加上 2026-12-31《新闻联播》里真正值得琢磨的两条：2027 年新年贺词，和年末最后一天的国务院常务会议。</p>
 <p><strong>本期内容：</strong></p>
 <ul>
 <li>悬念开场：美国政府突然宣布弃用一把用了近三十年的“数学锁”，换锁时间比原计划提前整整八年——理由不是量子计算机，是 AI。</li>
@@ -67,13 +67,13 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>960</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
+      <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
     <item>
       <title>第 2 期 · 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测）</title>
-      <description><![CDATA[<p>《AI 夜航》第 2 期，约 28 分 21 秒。夜里聊天式的一期：从哲学僵尸、缸中之脑、感质、图灵测试一路聊到中文屋，再讲三件真实公开的 AI 对齐实验——对齐伪装、o1 的「谋划」，以及 Claude Opus 4 的敲诈测试——最后落回一个想半宿的问题。</p>
+      <description><![CDATA[<p>《不止于 AI》第 2 期，约 28 分 21 秒。夜里聊天式的一期：从哲学僵尸、缸中之脑、感质、图灵测试一路聊到中文屋，再讲三件真实公开的 AI 对齐实验——对齐伪装、o1 的「谋划」，以及 Claude Opus 4 的敲诈测试——最后落回一个想半宿的问题。</p>
 <p><strong>本期内容：</strong></p>
 <ul>
 <li>悬念开场：哲学僵尸——外表跟你一模一样，里面灯却是关着的。你怎么确定屏幕那边真的「有人」？</li>
@@ -96,13 +96,13 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>1701</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
+      <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
 
     <item>
       <title>第 1 期 · AI 圈抢老师，新闻联播讲了两件和装修生意有关的事</title>
-      <description><![CDATA[<p>《AI 夜航》试听第一集。15 分钟，聊完过去两天最值得知道的 AI 大事，再说说昨晚《新闻联播》里跟全屋定制、跟装修生意有关的两件事。</p>
+      <description><![CDATA[<p>《不止于 AI》试听第一集。15 分钟，聊完过去两天最值得知道的 AI 大事，再说说昨晚《新闻联播》里跟全屋定制、跟装修生意有关的两件事。</p>
 <p><strong>本期内容：</strong></p>
 <ul>
 <li>《纽约时报》爆料：SpaceX 被曝悄悄拿 Anthropic 的 Claude 当老师，蒸馏训练自家 Grok；马斯克三小时内否认，两家还是生意伙伴。</li>
@@ -122,7 +122,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>893</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover-buzhi.jpg" />
+      <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </item>
   </channel>

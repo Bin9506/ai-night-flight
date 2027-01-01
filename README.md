@@ -1,120 +1,133 @@
-# 《AI 夜航》
+# 《不止于 AI》
 
-中文双人 AI 新闻播客，15 分钟一期。主播：小六（男声）、小航（女声）。
-每期聊过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里跟生意、跟普通人钱包有关的事。
+一档每天两期的中文双人 AI 播客。主播：小六（男声）、小航（女声）。节目由 AI 辅助创作与语音合成；人物、日期、论文与数字均核对公开出处，争议之处如实标明。
 
-这个仓库只做两件事：**放 RSS 订阅源 `feed.xml`**，以及**用 GitHub Release 托管每期的 MP3 音频**。它和老大（Bin9506）的其它项目无关。
+名字叫《不止于 AI》，是因为它不只讲模型和参数：早上一档把 AI 七十多年的来路从头讲一遍，傍晚一档是完全不打招呼的深度脑洞。
 
-## 订阅源地址
+## 两档节目（2027-01-02 起）
 
-- **RSS（主，给播客平台/客户端用）**：
-  `https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`
-- RSS 备用镜像（jsDelivr，国内访问更稳）：
+| 档期 | 时间 | 节目 | 时长 | 一句话 |
+| --- | --- | --- | --- | --- |
+| 晨间连载 | 每天 07:00 | 《AI 从无到有》 | 约 15 分钟 | 30 讲，4 季，从 1950 年图灵一路讲到 2027 年 AI 手机 |
+| 傍晚深度 | 每天 18:00 | 完全盲盒深度版 | 约 25–30 分钟 | 每天只挑最有画面感、最反常识、资料最硬的一个题 |
+
+### 晨间连载《AI 从无到有》｜4 季 30 讲
+
+- 第一季　造梦与挨打（1950–1988）　第 1–8 讲：图灵之问、达特茅斯会议、ELIZA 乌龙、感知机与一本书判的死刑、第一次寒冬、专家系统、反向传播、卷积网络与支票邮编
+- 第二季　蓄力与炸场（1997–2016）　第 9–15 讲：深蓝、ImageNet、AlexNet、辛顿的秘密拍卖、DeepMind 打雅达利、AlphaGo 第 37 手、AlphaFold
+- 第三季　引擎与豪赌（2017–2022）　第 16–22 讲：Transformer、BERT 与 GPT 分岔、OpenAI 转身、GPT-2 与 GPT-3、RLHF、2022-11-30
+- 第四季　群雄与当下（2023–2027）　第 23–30 讲：谷歌红色警报、OpenAI 五日宫斗、扩散模型、DeepSeek 时刻、慢思考、Agent、算力与电、AI 手机与 AIOS
+
+每一讲都是真人真事：有打赌、有吵架、有乌龙，也有反转。
+
+### 傍晚深度版｜完全盲盒
+
+不设栏目框，每天一个独立主题，从科学史、物理、心理实验或AI 现场里挑一个，按“开场钩子—故事展开—争议与反证—落回一个想半宿的问题”讲完。
+
+## 制作规范
+
+- 普通话双人对话，24000 Hz 单声道 64 kbps，每期分 3–6 段合成后拼接。
+- 固定片头 10 秒 + 固定片尾 20 秒；片头压低后有一句利落的双人开场报幕，然后直接进故事钩子。
+- 少写解释：不念教科书定义，不堆“换句话说”，多讲人物、时间线和真实细节。
+- 每期内容必须联网核查出处；节目结尾标注“AI 辅助创作与语音合成”。
+
+## 封面
+
+- 现行封面：`artwork/cover-buzhi.jpg`（1400×1400，RGB，暗炭底纯棱镜无字版）。RSS 的 `itunes:image` 与 `image/url` 都指向它。
+- 旧版封面 `artwork/cover.jpg`、`artwork/cover.png`（3000×3000，带《AI 夜航》字样）仅作历史存档，RSS 已不再引用。
+
+## 订阅源与分发路线
+
+当前分发路线：**喜马拉雅是总源头**（专辑《不止于 AI》，官方播客 RSS 同步开通后作为国内主源）；**小宇宙**和 **Apple Podcasts** 通过 RSS 认领同步；本 GitHub 仓库与 jsDelivr 是技术订阅源与备份源。
+
+- **RSS 订阅源（主，也是 `feed.xml` 里 `atom:link rel="self"` 指向的地址）**  
   `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/feed.xml`
-- 节目封面（3000×3000，JPG 456 KB / PNG 3.9 MB）：
-  - `https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg`
-  - `https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.png`
+- **RSS 备用（GitHub raw，国内访问可能不稳）**  
+  `https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`
+- **封面直链**  
+  `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg`
 
-在任何播客 App 里「通过 URL 添加节目 / 添加播客」，粘贴上面的 RSS 地址即可订阅。
+在任何播客 App 里“通过 URL 添加节目 / 添加播客”，粘贴上面的 RSS 地址即可订阅。
 
-## 目录结构
+## 仓库结构
 
 ```
-feed.xml                  播客 RSS（新增单集就是改它）
-artwork/cover.jpg         节目封面（RSS 里引用这张，3000×3000、72 dpi、RGB、无透明通道）
-artwork/cover.png         同一张封面的 PNG 原图（3000×3000）
-audio-src/                最近一期用于上传 Release 的 MP3 副本（不放 git，见 .gitignore）
+feed.xml                        播客 RSS（新增一期就是改它）
+episodes/                       每期 MP3，文件名 epNNN-YYYY-MM-DD.mp3，按不可变 commit SHA 直链引用
+artwork/cover-buzhi.jpg         现行封面（1400×1400，纯棱镜无字版）
+artwork/cover.jpg / cover.png   旧版带字封面，仅存档
 ```
 
-音频不提交进 git，全部挂在 Releases 里：
-`https://github.com/Bin9506/ai-night-flight/releases`
+音频直接提交在 `episodes/` 里，RSS 用“commit SHA 锁死的 jsDelivr 直链”引用（例如 `@a4598540.../episodes/ep004-2027-01-01.mp3`），这样不会受 `@main` 缓存影响，也不会被后续提交覆盖。
 
-## 以后怎么加下一期（三步）
+## 已上线单集
 
-1. **把新一期 MP3 传成新的 Release 附件**
-   打开仓库 → Releases → Draft a new release →
-   Tag 写 `ep002-YYYY-MM-DD`（集数 + 日期）→ 标题写「第 2 期 · 标题」→ 把 mp3 拖进附件区（文件名只用英文字母、数字、短横线，比如 `ai-night-flight-ep002-2027-01-01.mp3`）→ Publish release。
-   发布后记下两样东西：附件下载地址 `https://github.com/Bin9506/ai-night-flight/releases/download/ep002-YYYY-MM-DD/文件名.mp3`，和文件**准确的字节数**（`stat -c %s 文件名.mp3`）。
-   （命令行等价：`gh release create ep002-YYYY-MM-DD --repo Bin9506/ai-night-flight --title "第 2 期 · 标题" --notes "本期梗概" 文件.mp3`）
+| 期号 | 日期 | 档期 | 标题 | 时长 | 字节数 |
+| --- | --- | --- | --- | --- | --- |
+| 第 4 期 | 2027-01-01 | 深度版 | 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？ | 29:11 | 14,006,444 |
+| 第 3 期 | 2027-01-01 | 晨间版 | AI 逼着全球提前八年换密码；8.8 万颗卫星要上天当机房；新年贺词单独点名 AI | 16:00 | 7,679,660 |
+| 第 2 期 | 2026-12-31 | 深度版 | 如果 AI 真有了意识，你根本测不出来（缸中之脑 + 中文屋 + AI 撒谎实测） | 28:21 | 13,609,127 |
+| 第 1 期 | 2026-12-31 | 试听版 | AI 圈抢老师，新闻联播讲了两件和装修生意有关的事 | 14:53 | 7,145,132 |
 
-2. **在 `feed.xml` 的 `<channel>` 里、第 1 期 `<item>` 的上面，加一个新的 `<item>`**
-   照着这个模板填：
+## 怎么加下一期
+
+1. **放音频**：把剪好的 MP3 放到 `episodes/epNNN-YYYY-MM-DD.mp3`（只用英文字母、数字、短横线），提交并推送，记下这次提交的**完整 commit SHA** 和文件准确字节数（`stat -c %s 文件.mp3`）。
+2. **改 `feed.xml`**：在 `<channel>` 里、上一条 `<item>` 的上面插入新的一条，模板如下（`itunes` 命名空间沿用文件头部的声明）：
 
    ```xml
    <item>
-     <title>第 2 期 · 这一期的标题</title>
-     <description><![CDATA[<p>本期梗概……</p>]]></description>
-     <enclosure url="https://github.com/Bin9506/ai-night-flight/releases/download/ep002-YYYY-MM-DD/ai-night-flight-ep002-YYYY-MM-DD.mp3" length="音频准确字节数" type="audio/mpeg" />
-     <guid isPermaLink="false">ai-night-flight-ep002-YYYY-MM-DD</guid>
-     <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
-     <itunes:title>第 2 期 · 这一期的标题</itunes:title>
-     <itunes:episode>2</itunes:episode>
+     <title>第 5 期 · 这一期的标题</title>
+     <description><![CDATA[<p>两三句钩子 + 本期要点列表 + 主播署名</p>]]></description>
+     <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@COMMIT_SHA/episodes/ep005-2027-01-02.mp3" length="音频准确字节数" type="audio/mpeg" />
+     <guid isPermaLink="false">ai-night-flight-ep005-2027-01-02</guid>
+     <pubDate>Sat, 02 Jan 2027 07:00:00 +0800</pubDate>
+     <itunes:title>第 5 期 · 这一期的标题</itunes:title>
+     <itunes:episode>5</itunes:episode>
      <itunes:season>1</itunes:season>
      <itunes:episodeType>full</itunes:episodeType>
-     <itunes:duration>时长（秒）</itunes:duration>
+     <itunes:duration>900</itunes:duration>
      <itunes:explicit>false</itunes:explicit>
-     <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+     <itunes:image href="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/artwork/cover-buzhi.jpg" />
      <link>https://github.com/Bin9506/ai-night-flight</link>
    </item>
    ```
 
-   **每次要改的 5 个地方**：
-   - `guid`：全站唯一、永不改（推荐 `ai-night-flight-ep002-2027-01-01` 这种「集数+日期」）
-   - `pubDate`：RFC 2822 格式，带星期几和时区，例如 `Fri, 01 Jan 2027 08:00:00 +0800`
-   - `itunes:episode`：集数编号（1 递增）
-   - `length`：MP3 的准确字节数；填错会被 Apple 校验打回
-   - `itunes:duration`：时长，秒数（如 `893`）或 `14:53` 都行
-   - 顺手把 `<lastBuildDate>` 也改成当前北京时间。
-
-3. **提交并推送，然后核对**
+   每次要改的地方：
+   - `guid`：全站唯一、**永不修改**（推荐 `ai-night-flight-epNNN-YYYY-MM-DD`）
+   - `pubDate`：RFC 2822 格式，带星期与 `+0800`（晨间档 07:00，傍晚档 18:00）
+   - `itunes:episode`：集数编号，逐期加 1
+   - `enclosure url`：把 `COMMIT_SHA` 换成放音频那次提交的完整 40 位 SHA，**不要用 `@main`**
+   - `length`：MP3 的准确字节数；填错会被平台校验打回
+   - `itunes:duration`：时长（秒）
+   - `lastBuildDate`：改成当前北京时间
+3. **校验并推送**：
 
    ```bash
-   git add feed.xml && git commit -m "ep002: 第 2 期" && git push
-   curl -s https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml | python3 -c "import sys, xml.etree.ElementTree as ET; ET.parse(sys.stdin); print('XML OK')"
-   curl -I -L -r 0-1 "新一期 enclosure 的 URL"   # 看 206 + content-type: audio/mpeg
+   python3 -c "import xml.etree.ElementTree as ET; ET.parse('feed.xml'); print('XML OK')"
+   git add feed.xml episodes && git commit -m "EP05: 第 5 期上线" && git push
+   curl -sS "https://purge.jsdelivr.net/gh/Bin9506/ai-night-flight@main/feed.xml"   # 清 jsDelivr 的 @main 缓存
+   curl -sIL -r 0-1 "新一期 enclosure 的 URL"                                     # 应为 206 + content-type: audio/mpeg
    ```
 
-   推送后一般几分钟内 Apple Podcasts / 小宇宙会自动从 RSS 拉到新一期，不用重新提交。
+推送后，各平台会按各自的 RSS 抓取节奏自动拉到新一期。
 
-## 怎么让别人搜到
+## 元信息约定（改 `feed.xml` 前先看）
 
-RSS 建好后，**别人还不能在 Apple 播客或小宇宙里搜到**——要本人（我或老大）去两个平台各提交一次 RSS。以下是两步，均需用**本人账号**登录，我（AI）不会登录他的账号。
+- `<atom:link rel="self">` **必须等于主订阅源**，也就是 `https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@main/feed.xml`；不要写回 `raw.githubusercontent.com`，否则从 jsDelivr 订阅会被客户端改指向 raw 而卡住或没反应。
+- 频道级 `<itunes:image>`、`<image><url>` 与每条 `<item>` 的 `<itunes:image>` 统一指向 `artwork/cover-buzhi.jpg` 的 jsDelivr 地址。
+- 节目名统一为《不止于 AI》；`<copyright>` 为 `© 2027 不止于 AI`。
+- 这个仓库是公开的：`feed.xml` 与 `README.md` 都**不写**任何个人邮箱、手机号、账号、密钥或凭据。
+- 现有 4 期的 `guid`、`pubDate`、`enclosure`（其中第 2–4 期为 commit SHA 不可变直链）已冻结，不随元信息调整而改动。
 
-### 1. Apple Podcasts（Apple 播客）提交
+## 已验证的技术要点
 
-入口：<https://podcastsconnect.apple.com>（需用**他自己的 Apple ID** 登录；首次使用要同意协议，可能要求补全付款/姓名信息用于账户启用）。
+- RSS 2.0 + `<?xml version="1.0" encoding="UTF-8"?>`，`xmlns:itunes` 与 `xmlns:atom` 命名空间完整；`xml.etree.ElementTree` 解析通过。
+- `<channel>`：`title` / `description` / `language=zh-cn` / `copyright` / `itunes:author` / `itunes:type=episodic` / `itunes:category text="News"` / `itunes:explicit=false` / `itunes:image` / `image` / `link` / `atom:link rel="self"` / `lastBuildDate`。
+- `<item>`：`title` / `description`（CDATA）/ `enclosure`（url + length + type="audio/mpeg"）/ `guid isPermaLink="false"` / `pubDate`（RFC 2822，+0800）/ `itunes:title` / `itunes:episode` / `itunes:season` / `itunes:episodeType` / `itunes:duration` / `itunes:explicit` / `itunes:image` / `link`。
+- 文本编码 UTF-8，正文用中文引号，`&` 一律转义为 `&amp;`，不使用 HTML 命名实体。
+- 封面为 1400×1400 正方形 JPG、RGB、无透明通道，符合 Apple 1400–3000 px 方形要求。
+- 音频为 MP3，`length` 与实际文件字节数一致；jsDelivr 直链支持 HEAD 与 Range（`206 partial content`，`accept-ranges: bytes`）。
 
-要点：
-1. 登录后点左上/顶部 **「+」→ New Show / 新节目 → 「Add a show with an RSS feed」/「添加有 RSS Feed 的节目」**。
-2. 粘贴 RSS：`https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`（也可用直通链接一步带入：`https://podcastsconnect.apple.com/my-podcasts/new-feed?submitfeed=https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`）。
-3. 系统会自动从 RSS 读出节目信息（RSS 里的元数据会覆盖你在 Connect 里手填的内容）：
-   - **节目名**：AI 夜航
-   - **语言**：简体中文（zh-cn）
-   - **分类**：News（新闻）
-   - **Explicit / 儿童不宜**：否（false）
-   - **封面**：RSS 里已指向 `artwork/cover.jpg`（3000×3000 方图、JPG、RGB、无透明通道，满足 Apple 1400–3000 px 要求），无需再传
-4. 「节目信息」页核对无误 → 填「内容版权」（是否有第三方版权音乐/素材，本节目为原创口播，选无第三方素材即可）→ 填**联系人信息**（邮箱、姓名，Apple 出问题时联系用）→「供应情况」里选国家/地区（默认全部；只想中文区也可只选中国等）、勾选「分发此节目」（同意进入 Apple 播客目录，别人才能搜到）、公开时间选「发布后立即」。
-5. 点「存储」→ 回节目页点**「发布 / Submit for Review」**。系统会先做 RSS 技术校验（几分钟内出结果），通过后进入人工审核。
-6. **审核时长**：官方没有承诺固定时效，一般 **1–3 个工作日**（Apple 自己说可能更久，也见过 24 小时内通过）。通过后会发确认邮件，附上节目在 Apple 播客的链接；之后在 Apple 播客里搜「AI 夜航」就能搜到。状态可在 Connect 里看。
+## 版权与声明
 
-### 2. 小宇宙 提交（creator center）
-
-入口：<https://podcaster.xiaoyuzhoufm.com>（用手机号登录小宇宙账号；主播后台部分功能要**实名认证**：手持身份证照片 + 姓名 + 身份证号）。
-
-要点：
-1. 登录主播后台 → 按页面提示**「导入已有节目 / 通过 RSS 创建播客」**，粘贴 RSS：`https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/feed.xml`。
-2. 等待小宇宙抓取，会读出节目名、简介、封面和现有单集。确认抓到的单集是第 1 期、时长 14:53。
-3. **验证所有权**：小宇宙会给「RSS 里登记的邮箱」发验证码（**目前 feed.xml 里没有写 owner 邮箱，因为不想把他的个人邮箱公开在公网 XML 里**）。没有邮箱时可走「上传主播后台/节目后台截图」方式验证；或以后在 `feed.xml` 的 `<channel>` 里加 `<itunes:owner><itunes:name>小航</itunes:name><itunes:email>他的邮箱</itunes:email></itunes:owner>` 再验证。
-4. 提交后等审核（通常 1–2 天，也有当天通过）。通过后在小宇宙里搜「AI 夜航」即可找到；之后 RSS 更新会自动同步单集。
-
-> 备注：小宇宙对「纯 RSS 搬运、简介太短、只有 1 期」的节目审核有时偏严，简介和单集转折写足会更容易过。两个平台都提交后，别人就能直接搜到；把 RSS 链接发给朋友也能在任何播客 App 里直接订阅。
-
-## 已验证的技术要求（对照 Apple 规范）
-
-- RSS 2.0 + `<?xml version="1.0" encoding="UTF-8"?>` 声明，`xmlns:itunes` 与 `xmlns:atom` 命名空间完整
-- `<channel>`：`title` / `description` / `language=zh-cn` / `itunes:author` / `itunes:category text="News"` / `itunes:explicit=false` / `itunes:image` / `image` / `copyright` / `link` / `atom:link self`
-- `<item>`：`title` / `description`（CDATA）/ `enclosure`（url + length + type="audio/mpeg"）/ `guid isPermaLink="false"` / `pubDate`（RFC 2822，`+0800`）/ `itunes:duration` / `itunes:episode` / `itunes:season` / `itunes:episodeType` / `itunes:explicit` / `itunes:image`
-- 字体编码：UTF-8，正文用中文引号「」，没有 `&rsquo;` 之类的 HTML 命名实体；`&` 已转义为 `&amp;`
-- 封面：3000×3000 正方形、JPG/PNG、RGB、无 alpha、72 dpi（RSS 用 `cover.jpg`，456 KB；`cover.png` 为原图）
-- 音频：MP3，893 秒，7,145,132 字节，`length` 与文件一致
-- 托管：音频在 GitHub Releases，支持 HEAD 与 Range（206 partial content）
+节目内容由 AI 辅助创作与语音合成；文稿中的年份、人物、论文与数字均核对公开出处，不编造。© 2027 不止于 AI。
