@@ -17,7 +17,34 @@
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
     <description>中文双人 AI 新闻播客，15 分钟一期。主播小六（男声）和小航（女声）带你过一遍过去 24–48 小时最值得知道的 AI 新闻，再用大白话解读前一晚《新闻联播》里值得琢磨的事。不念原稿，只说人话。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:30:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:00:00 +0800</lastBuildDate>
+
+    <item>
+      <title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</title>
+      <description><![CDATA[<p>《AI 夜航》第 4 期，2027-01-01 深度版，28 分 58 秒。你眼睛里真正高清的地方只有指甲盖那么大——宇宙也许一样。翻完模拟假说、普朗克像素、延迟选择量子擦除和曼德拉效应，最后发现最抠门的渲染器长在你自己脑子里。</p>
+<p><strong>本期看点：</strong></p>
+<ul>
+<li>指甲盖大的高清区：中央凹只有约 2 度视角、占视网膜面积不到 1%，大脑却分了一半视觉皮层给它；盲点、眼球乱跳，全靠脑补。</li>
+<li>博斯特罗姆 2003 年的三选一，他自己却说“我们大概不在模拟里”；基平 2020 贝叶斯算完，最慷慨也只有一半。</li>
+<li>宇宙的像素：普朗克长度 1.616255×10^-35 米、普朗克时间 5.391247×10^-44 秒、惠勒“从比特到万物”、贝肯斯坦界与全息原理、劳埃德 10^120 次运算；沃普森“信息动力学第二定律”与他的众筹实验。</li>
+<li>真去找像素：费米实验室 Holometer 以 4.6σ 排除霍根的全息噪声模型；费米卫星 GRB 090510 的 31 GeV 光子飞了七十多亿年没掉帧；贝内等人的立方晶格宇宙线检验；瓦扎 2025 年的能量账与 2026 年的回击；保罗·戴维斯的冷水。</li>
+<li>延迟选择量子擦除（Kim 等 1999/2000）：屏幕上从头到尾只有两坨，条纹只出现在事后配对里；没有擦除，也没有未来改动过去。</li>
+<li>看不见的大猩猩（1999，46% 没看见；2013 年 24 位放射科医生 83% 没看见）、门板换人（1998，15 人里 7 人发现）。</li>
+<li>视觉曼德拉效应（Prasad &amp; Bainbridge 2022）：40 个图标里 7 个错得整齐；舆观 2022 年调查；DRM 虚假记忆 55%；洛夫特斯“商场走丢”25%；“撞”与“碰”只差一个词。</li>
+</ul>
+<p>主播：小六（男声）、小航（女声）。出处：Bostrom 2003/2009、Kipping 2020、CODATA 2022、Wheeler 1989、Lloyd 2002、Holometer 2015/2017、Fermi-LAT Nature 2009、Beane et al. 2014、Vazza 2025、Popular Mechanics 2026-10-20、Kim et al. 2000、Kastner 2019、Simons &amp; Chabris 1999、Drew et al. 2013、Prasad &amp; Bainbridge 2022、YouGov 2022、Roediger &amp; McDermott 1995、Loftus &amp; Pickrell 1995、Loftus &amp; Palmer 1974、Simons &amp; Levin 1998。</p>]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@981fb179a1955a17a36d59816f016781008a0857/episodes/ep004-2027-01-01.mp3" length="13907756" type="audio/mpeg" />
+      <guid isPermaLink="false">ai-night-flight-ep004-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0800</pubDate>
+      <itunes:title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1738</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://raw.githubusercontent.com/Bin9506/ai-night-flight/main/artwork/cover.jpg" />
+      <link>https://github.com/Bin9506/ai-night-flight</link>
+    </item>
 
     <item>
       <title>第 3 期 · AI 逼着全球提前八年换密码；8.8 万颗卫星要上天当机房；新年贺词单独点名 AI</title>
