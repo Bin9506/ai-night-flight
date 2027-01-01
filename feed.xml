@@ -17,7 +17,31 @@
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
     <description>每天两期，不念原稿，只聊有画面、有反转、资料经得起查的故事。早上 07:00 连载《AI 从无到有》30 讲，从 1950 年图灵一路讲到 2027 年 AI 手机；傍晚 18:00 是一期完全盲盒的深度脑洞。本节目由 AI 辅助创作与语音合成，小六 &amp; 小航主讲。</description>
-    <lastBuildDate>Sat, 02 Jan 2027 02:40:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:05:00 +0800</lastBuildDate>
+
+    <item>
+      <title>AI 从无到有 第 1 讲：1950 年，一个三十八岁的男人问了一句「机器能思考吗」</title>
+      <description><![CDATA[<p>《不止于 AI》晨间连载《AI 从无到有》第 1 讲，2027-01-02，15 分 30 秒。一九五〇年秋天，三十八岁的图灵在一本英国哲学杂志上只抛了一个问题：机器能思考吗？他设下一个五十年后的赌注，把当时能想到的九条反驳一条条怼了回去，最后留下一个「小孩机器」的设想——七十五年后的大模型，似乎还在绕着这篇论文打转。</p>
+<ul>
+<li>一九五〇年的现场：曼彻斯特「宝贝机」内存只有一百二十八个字节，ENIAC 四年前才刚亮相</li>
+<li>模仿游戏：A 男、B 女、C 提问者，隔着打字电报机怎么玩</li>
+<li>九条反驳逐条应对：神学、数学、意识、各种不可能、拉芙蕾丝夫人的疑问，以及「机器会让人吃惊」</li>
+<li>小孩机器：为什么不直接造一台成人头脑的机器，而是给机器一个小孩的脑子，再慢慢教</li>
+<li>尾声：一九五二年的 BBC 辩论，图灵说他还得等上一百年</li>
+</ul>
+<p>主播：小六（男声）、小航（女声）。本期内容由 AI 辅助创作，语音由 AI 合成。主要出处：Turing, Computing Machinery and Intelligence, Mind 59(236), 1950，DOI 10.1093/mind/LIX.236.433；曼彻斯特大学计算机 50 周年档案；The Essential Turing (2004)。</p>]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@7003e3b7e6a95efc59cca679aa345959de4eab63/episodes/ep005-2027-01-02-morning.mp3" length="7442117" type="audio/mpeg" />
+      <guid isPermaLink="false">ai-night-flight-ep005-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0800</pubDate>
+      <itunes:title>AI 从无到有 第 1 讲：1950 年，一个三十八岁的男人问了一句「机器能思考吗」</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:15:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://bin9506.github.io/ai-night-flight/artwork/cover-buzhi-3000-72.jpg" />
+      <link>https://github.com/Bin9506/ai-night-flight</link>
+    </item>
 
     <item>
       <title>第 4 期 · 如果宇宙是一段刚跑起来的代码，为什么它舍不得给我们无限分辨率？</title>
