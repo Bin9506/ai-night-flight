@@ -17,7 +17,32 @@
       <link>https://github.com/Bin9506/ai-night-flight</link>
     </image>
     <description>每天两期，不念原稿，只聊有画面、有反转、资料经得起查的故事。早上 07:00 连载《AI 从无到有》30 讲，从 1950 年图灵一路讲到 2027 年 AI 手机；傍晚 18:00 是一期完全盲盒的深度脑洞。本节目由 AI 辅助创作与语音合成，小六 &amp; 小航主讲。</description>
-    <lastBuildDate>Sat, 02 Jan 2027 07:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:10:00 +0800</lastBuildDate>
+
+    <item>
+      <title>你每晚都被锁住八小时：大脑断电以后，到底在后台跑什么？（《不止于 AI》第 6 期）</title>
+      <description><![CDATA[<p>《不止于 AI》第 6 期，2027-01-02 晚间盲盒深度版，29 分 54 秒。你每晚睡着以后，全身肌肉会被一条命令锁死，眼球在眼皮底下飞快乱转，脑子却热闹得像白天。这一期从一条最没道理的事讲起：睡觉，在进化上根本说不通，可几乎所有的动物都戒不掉。</p>
+<ul>
+<li>一条最没道理的事：睡着的动物最没防备，为什么海豚半个脑子轮流睡、大军舰鸟飞在天上一天只睡 41 分钟、连没有脑子的水母也要睡</li>
+<li>洗脑现场：2013 年小鼠脑细胞之间的缝撑大约六成，2019 年人脑里每 20 秒一次的脑脊液大浪；2024 年帝国理工在《自然·神经科学》上泼了冷水，2025 年两拨人在同一本杂志上当面吵了起来</li>
+<li>一只把梦演出来的猫：朱维弄坏猫脑干里的一小撮神经元，猫在快速眼动睡眠里站起来张望、扑咬；人所患的快速眼动睡眠行为障碍，诊断后五年有三分之一被查出神经退行性疾病</li>
+<li>半夜在偷练的大脑：睡着的老鼠把白天跑过的路重放一遍，斑胸草雀在梦里把白天那首歌又唱了一遍，睡一觉以后 59% 的人发现了隐藏规律</li>
+<li>1953 年的两页论文，和 2021 年四国实验室在梦里发出的 158 次提问、29 次答对</li>
+<li>把梦读出来：2013 年京都的机器在两个词里选一个，猜中六成；梦里数数跟现实差不多，走路却慢五成</li>
+</ul>
+<p>主播：小六（男声）、小航（女声）。本期内容由 AI 辅助创作，双人语音由 AI 合成；事实与数字均据公开发表的论文与报道整理，文字稿文末列有全部出处。</p>]]></description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/Bin9506/ai-night-flight@91540ce774552e5a347e6e96f8bb540c7cbcc9db/episodes/ep006-2027-01-02-deep.mp3" length="14356221" type="audio/mpeg" />
+      <guid isPermaLink="false">ai-night-flight-ep006-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0800</pubDate>
+      <itunes:title>你每晚都被锁住八小时：大脑断电以后，到底在后台跑什么？（《不止于 AI》第 6 期）</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1794</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://bin9506.github.io/ai-night-flight/artwork/cover-buzhi-3000-72.jpg" />
+      <link>https://github.com/Bin9506/ai-night-flight</link>
+    </item>
 
     <item>
       <title>AI 从无到有 第 1 讲：1950 年，一个三十八岁的男人问了一句「机器能思考吗」</title>
